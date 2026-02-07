@@ -1,0 +1,28 @@
+button:hover {
+    background-color: lightblue;
+    color: yellow;
+    border: 2px solid black;
+    cursor: pointer;
+
+
+
+}
+p[class~="para"] {
+    color: red;
+
+}
+p{
+    color: green;
+}   
+p[class^="e"] {
+    color: brown;
+
+}
+p[class$="t"] {
+    color: blue;
+
+}
+p[class*="te"] {
+    color: purple;
+
+}
